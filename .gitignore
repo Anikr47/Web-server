@@ -1,0 +1,4 @@
+#ignore intelliJ idea project files
+.idea
+#ignores compiled class files
+*.class
